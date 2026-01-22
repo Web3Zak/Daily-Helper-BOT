@@ -1,0 +1,14 @@
+[
+  {
+    "id": "YOUR_ADS_PROFILE_ID_1",
+    "name": "Account_1",
+    "pipworld": true,
+    "trex": false
+  },
+  {
+    "id": "YOUR_ADS_PROFILE_ID_2",
+    "name": "Account_2",
+    "pipworld": false,
+    "trex": true
+  }
+]
